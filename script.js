@@ -1,32 +1,73 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const tabs = document.querySelector(".tabs");
+    const tabButtons = document.querySelectorAll(".tab-button");
+    const tabContents = document.querySelectorAll(".tab-content");
+    const topLink = document.querySelector(".top-link");
+    const dateTodaySpan = document.querySelector('.dateToday');
+    const contactForm = document.querySelector('.contact-form');
 
-const menuBtn = document.querySelector('.menu');
-const navLinks = document.querySelector(".nav-links");
-const navSection = document.querySelector(".nav-section");
-
-menuBtn.addEventListener('click', () => {
-    const navSectionHeight = navSection.getBoundingClientRect().height;
-    const navLinksHeight = navLinks.getBoundingClientRect().height;
-
-     if(navSectionHeight === 0){
-        navSection.style.height = `${navLinksHeight}px`;
-     }
-     else{
-        navSection.style.height = 0;
-     }
-     console.log("hi");
-     
-})
-
-const topLink = document.querySelector('.top-link');
-
-// top scroll
-window.addEventListener('scroll', function(){
-    const scrollHeight = window.pageYOffset;
-    if(scrollHeight > 700){
-        topLink.classList.add('show-link')
+    if (dateTodaySpan) {
+        dateTodaySpan.textContent = new Date().getFullYear();
     }
-    else{
-        topLink.classList.remove('show-link')
-    }
-})
 
+    if (tabs) {
+        tabs.addEventListener("click", (e) => {
+            const id = e.target.dataset.tab;
+
+            if (id) {
+                tabButtons.forEach(btn => {
+                    btn.classList.remove("active");
+                });
+                e.target.classList.add("active");
+
+                tabContents.forEach(content => {
+                    content.classList.remove("active");
+                });
+                const element = document.getElementById(id);
+                if (element) {
+                    element.classList.add("active");
+                }
+            }
+        });
+    }
+
+    window.addEventListener("scroll", () => {
+        const scrollHeight = window.pageYOffset;
+        if (topLink) {
+            if (scrollHeight > 500) {
+                topLink.classList.add("show-link");
+            } else {
+                topLink.classList.remove("show-link");
+            }
+        }
+    });
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const form = e.target;
+            const data = new FormData(form);
+            const action = form.action;
+
+            try {
+                const response = await fetch(action, {
+                    method: 'POST',
+                    body: data,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    alert('Your message has been sent successfully!');
+                    form.reset();
+                } else {
+                    alert('Oops! There was a problem submitting your form.');
+                }
+            } catch (error) {
+                alert('Oops! There was a problem submitting your form.');
+            }
+        });
+    }
+});
