@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Projects</title>
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="./favicon/image.png">
+    <!-- fonts -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <!-- css  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="top" id="top">
+            <h1 class="logo"><em>NOVY</em> <span>.</span></h1>
+            <div class="menu-icon">
+            <i class="fa fa-bars menu"  ></i>
+        </div>
+        </div>
+        <div class="nav-section">
+            <ul class="nav-links">
+                <li><a href="index.html" class="scroll-link"> <i class="fa fa-home"></i> &nbsp;Home</a></li>
+                <li><a href="index.html#about" class="scroll-link"><i class="fa fa-info-circle"></i> &nbsp; About</a></li>
+                <li><a href="projects.html">Stories from my work</a></li>
+                <li><a href="index.html#contact" class="scroll-link"><i class="fa-solid fa-user"></i> &nbsp; Contact</a></li>
+            </ul>
+        </div>
+    </header>
+   
+    <section class="projects" id="projects">
+      <h2>All Projects &blacktriangleright;</h2>
+
+      <div class="tabs">
+        <button class="tab-button active" data-tab="web">Web Development</button>
+        <button class="tab-button" data-tab="hci">HCI & Data</button>
+      </div>
+    
+      <div id="web" class="tab-content active">
+        <div class="project-template">
+    
+            <!-- Maternal Care Platform -->
+            <div class="project">
+              <img src="./images/preggs.png" alt="Maternal Care Platform" class="project-img" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x200?text=Project+Image';">
+              <h4>Maternal Care Platform</h4>
+              <p><strong>Problem:</strong> Many expectant mothers lack structured access to personalized pregnancy health tracking.</p>
+              <p><strong>Approach:</strong> Built a web platform that tracks pregnancy milestones and provides tailored health tips. Integrated charts for visualizing user health and engagement trends.</p>
+              <p><strong>Skills:</strong> ReactJS, Chart.js, Firebase, UI/UX Design</p>
+              <div class="project-links">
+                <a href="project1.html" class="btn-view">Read More</a>
+                <a href="https://github.com/Miel-cyb/MaternalCare" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+        
+            <!-- Online Voting Platform -->
+            <div class="project">
+              <img src="./images/vote.png" alt="Online Voting System" class="project-img" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x200?text=Project+Image';">
+              <h4>Online Voting Platform (Mini Project)</h4>
+              <p><strong>Problem:</strong> Traditional student election processes were prone to multiple votes and lacked automation.</p>
+              <p><strong>Approach:</strong> Developed a Firebase-authenticated voting platform ensuring one-time secure voting. Included registration, verification, and vote confirmation modules.</p>
+              <p><strong>Skills:</strong> HTML, CSS, JavaScript, Firebase Authentication</p>
+              <div class="project-links">
+                <a href="project2.html" class="btn-view">Read More</a>
+                <a href="https://github.com/Miel-cyb/Mini-Project" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+
+        </div>
+      </div>
+    
+      <div id="hci" class="tab-content">
+        <div class="project-template">
+    
+            <!-- Genius AI Platform -->
+            <div class="project">
+              <img src="./images/genius.png" alt="Genius AI Platform" class="project-img" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x200?text=Project+Image';">
+              <h4>Unified vs. Fragmented Generative AI Interfaces: Cognitive and Interactional Impacts</h4>
+              <p><strong>Problem:</strong> Do users(students) really learn when engaging with LLM? How does the interface design of AI platform encourage actual learning with the existing automative nature of outputs?</p>
+              <p><strong>Approach:</strong> Designed and developed a ReactJS platform that integrates image, audio, video generation, and chatbot functionalities.</p>
+              <p><strong>Skills:</strong> ReactJS, OpenAI API, TailwindCSS, Responsive UI</p>
+              <div class="project-links">
+                <a href="project3.html" class="btn-view">Read More</a>
+                <a href="https://github.com/Miel-cyb/GenAI-platform" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+        
+            <!-- Consumer Behavior Study -->
+            <div class="project">
+              <img src="./images/thonket.png" alt="Consumer Behavior Study" class="project-img" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x200?text=Project+Image';">
+              <h4>Consumer Behavior Study</h4>
+              <p><strong>Problem:</strong> Understanding the factors that influence consumer purchasing decisions, especially in the context of online vs. in-person shopping.</p>
+              <p><strong>Approach:</strong> Conducted a survey-based study to analyze consumer behavior and preferences, and used statistical modeling to identify key predictors of online shopping adoption.</p>
+              <p><strong>Skills:</strong> Python, Pandas, Scikit-learn, Matplotlib, Seaborn, HCI Analysis</p>
+              <div class="project-links">
+                <a href="project4.html" class="btn-view">Read More</a>
+                <a href="https://github.com/Miel-cyb/ConsumerBehaviorStudy" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+    
+             <!-- AI Use and Academic Performance -->
+            <div class="project">
+              <img src="./images/ai_study.png" alt="AI Use and Academic Performance" class="project-img" onerror="this.onerror=null;this.src='httpshttps://via.placeholder.com/300x200?text=Project+Image';">
+              <h4>AI Use and Academic Performance: An Exploratory Analysis</h4>
+              <p><strong>Problem:</strong> Investigating the correlation between AI-assisted writing and academic performance.</p>
+              <p><strong>Approach:</strong> Analyzed data from 275 students, examining AI detection scores, assignment results, and test performance to identify patterns in AI-mediated learning.</p>
+              <p><strong>Skills:</strong> Python, Pandas, Scikit-learn, Matplotlib, Seaborn</p>
+              <div class="project-links">
+                <a href="project5.html" class="btn-view">Read More</a>
+                <a href="https://github.com/Miel-cyb/student_ai_detector_study" target="_blank" class="github-link"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+    
+        </div>
+      </div>
+    </section>
+    
+      <a class="scroll-link top-link" href="#top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - AI Use and Academic Performance</title>
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="./favicon/image.png">
+    <!-- fonts -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <!-- css  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="top" id="top">
+            <h1 class="logo"><em>NOVY</em> <span>.</span></h1>
+            <div class="menu-icon">
+            <i class="fa fa-bars menu"  ></i>
+        </div>
+        </div>
+        <div class="nav-section">
+            <ul class="nav-links">
+                <li><a href="index.html" class="scroll-link"> <i class="fa fa-home"></i> &nbsp;Home</a></li>
+                <li><a href="index.html#about" class="scroll-link"><i class="fa fa-info-circle"></i> &nbsp; About</a></li>
+                <li><a href="projects.html">Stories from my work</a></li>
+                <li><a href="index.html#contact" class="scroll-link"><i class="fa-solid fa-user"></i> &nbsp; Contact</a></li>
+            </ul>
+        </div>
+    </header>
+   
+    <section class="project-summary">
+        <h2>AI Use and Academic Performance: An Exploratory Analysis</h2>
+        <div style="text-align: center; margin-bottom: 30px; margin-top: 20px;">
+            <a href="https://github.com/Miel-cyb/student_ai_detector_study" target="_blank" class="btn-view">
+                <i class="fa-brands fa-github"></i> View Code on GitHub
+            </a>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Overview</h3>
+            <p>This study explores the evolving relationship between AI-assisted writing tools and student performance outcomes in higher education. As institutions increasingly employ AI detection systems to monitor originality, questions arise about whether AI use hinders authentic learning and long-term knowledge transfer. This project investigates whether students with higher AI detection scores in assignments perform differently in traditional, non-AI assessments such as class tests.</p>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Research Objective</h3>
+            <p>To determine if reliance on AI in academic writing correlates with weaker conceptual understanding and test performance, and to identify behavioral patterns in AI-mediated learning.</p>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Methodology</h3>
+            <p>
+            A total of <strong>275 undergraduate students</strong> participated in this study. Each student had previously submitted an assignment, which was evaluated using both traditional grading and <strong>AI detection systems</strong> to assess the extent of AI-assisted writing. Weeks later, the same students completed a <strong>class test</strong> covering similar topics without access to AI tools, allowing for a direct comparison of conceptual understanding versus AI-assisted performance.
+            </p>
+            
+            <p>
+            The dataset contained three primary variables for each participant: 
+            <strong>AI detection score</strong> (percentage of AI-generated content), 
+            <strong>assignment grade</strong>, and 
+            <strong>class test score</strong>. 
+            These were compiled into a single Excel sheet and preprocessed using Python (Pandas and NumPy) to handle missing values, normalize score ranges, and create derived variables such as <em>Score Gap</em> (difference between assignment and test performance) and <em>High_AI</em> (binary indicator for AI-heavy submissions).
+            </p>
+            
+            <p>
+            Statistical analyses were performed using <strong>Pearson</strong> and <strong>Spearman correlation tests</strong> to measure relationships between AI detection and performance metrics. 
+            Effect sizes were estimated using <strong>Cohen’s d</strong> to assess group differences between high- and low-AI users. 
+            Visualization libraries such as <strong>Matplotlib</strong> and <strong>Seaborn</strong> were used to generate <strong>heatmaps, distribution plots, and boxplots</strong> illustrating the patterns between AI usage, assignment quality, and test outcomes.
+            </p>
+            
+            <p>
+            All analyses were conducted within a reproducible pipeline structured across dedicated Python modules (<code>src/dataclean.py</code>, <code>src/analysis.py</code>, and <code>src/visualization.py</code>), ensuring clear data flow and replicability.
+            </p>
+            
+            <ul>
+                <li style="margin-bottom: 10px;">Data preprocessing and cleaning using Python and Pandas.</li>
+                <li style="margin-bottom: 10px;">Feature engineering to derive Score Gap, Performance Level, and High_AI indicators.</li>
+                <li style="margin-bottom: 10px;">Statistical analysis, including Pearson and Spearman correlations, and Cohen’s d for effect size estimation.</li>
+                <li style="margin-bottom: 10px;">Visualization using heatmaps and boxplots to depict relationships between AI use and performance variation.</li>
+            </ul>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Key Findings</h3>
+             <table>
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Observation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Students analyzed</td>
+                        <td>275</td>
+                    </tr>
+                    <tr>
+                        <td>High-AI score group</td>
+                        <td>153</td>
+                    </tr>
+                    <tr>
+                        <td>Low-AI score group</td>
+                        <td>122</td>
+                    </tr>
+                    <tr>
+                        <td>Pearson (AI vs. Score Gap)</td>
+                        <td>0.014</td>
+                    </tr>
+                    <tr>
+                        <td>Spearman</td>
+                        <td>-0.048</td>
+                    </tr>
+                     <tr>
+                        <td>Cohen’s d</td>
+                        <td>0.018 (very small effect)</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 20px;">No significant correlation was found between AI detection and subsequent test performance. However, subtle behavioral indicators suggested that some students using AI extensively relied less on reflective learning strategies.</p>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Discussion</h3>
+            <p>Students with higher AI detection did not underperform significantly on test scores. This suggests that AI-assisted work may not inherently reduce knowledge transfer, though potential overreliance patterns require further behavioral study.</p>
+            <p>Future research should examine additional behavioral markers such as time-on-task, revision frequency, and perception of AI guidance to better model how automation influences learning depth.</p>
+        </div>
+    </section>
+    
+      <a class="scroll-link top-link" href="#top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

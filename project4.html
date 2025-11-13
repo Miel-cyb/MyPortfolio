@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Consumer Behavior Study</title>
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="./favicon/image.png">
+    <!-- fonts -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <!-- css  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="top" id="top">
+            <h1 class="logo"><em>NOVY</em> <span>.</span></h1>
+            <div class="menu-icon">
+            <i class="fa fa-bars menu"  ></i>
+        </div>
+        </div>
+        <div class="nav-section">
+            <ul class="nav-links">
+                <li><a href="index.html" class="scroll-link"> <i class="fa fa-home"></i> &nbsp;Home</a></li>
+                <li><a href="index.html#about" class="scroll-link"><i class="fa fa-info-circle"></i> &nbsp; About</a></li>
+                <li><a href="projects.html"><i class="fa-solid fa-book"></i> &nbsp;Stories from my work</a></li>
+                <li><a href="index.html#contact" class="scroll-link"><i class="fa-solid fa-user"></i> &nbsp; Contact</a></li>
+            </ul>
+        </div>
+    </header>
+   
+    <section class="project-summary">
+        <h2>Consumer Decision Behavior and HCI in E-Commerce</h2>
+        
+        <div style="text-align: center; margin-bottom: 30px; margin-top: 20px;">
+            <a href="https://github.com/Miel-cyb/ConsumerBehaviorStudy" target="_blank" class="btn-view">
+                <i class="fa-brands fa-github"></i>&nbsp; View on GitHub
+            </a>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Introduction</h3>
+            <p>This project investigates consumer decision behavior, focusing on how external factors such as discounts, trends, and product availability shape purchasing choices. It further explores how these behavioral patterns relate to Human–Computer Interaction (HCI), particularly in the context of user trust and engagement with e-commerce systems.
+
+                The primary objective is to enhance data-driven decision-making for Fast-Moving Consumer Goods (FMCG) distribution companies by identifying key features that influence consumer behavior. Understanding these factors can support better management of stock , informed marketing strategies, and efficient sales forecasting based on both historical data and human factors.
+                
+                Additionally, the study examines user interaction with online shopping platforms, analyzing how design, accessibility, and perceived trust impact purchase intent offering insights valuable to online-based retailers.</p>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Method</h3>
+            <p>An online survey with 34 participants gathered data on behavioral reactions to pricing changes, stock availability, discount incentives, and online shopping experiences. Data were cleaned, encoded, and analyzed using correlation matrices and logistic regression to identify determinants of preferred shopping mode and trust.</p>
+        </div>
+        
+        <div class="summary-subsection">
+            <h3>Results</h3>
+            <p>Price sensitivity, discount responsiveness, and trust were primary predictors of shopping behavior. Participants emphasizing ease of navigation, security, and website speed showed stronger preference for e-commerce. However, a sizable group still preferred in-store shopping due to trust deficits and negative usability experiences online.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Accuracy</td>
+                        <td>0.86</td>
+                    </tr>
+                    <tr>
+                        <td>Precision (Offline)</td>
+                        <td>1.00</td>
+                    </tr>
+                    <tr>
+                        <td>Precision (Online)</td>
+                        <td>0.50</td>
+                    </tr>
+                    <tr>
+                        <td>F1-Score (Average)</td>
+                        <td>0.87</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="summary-subsection">
+            <h3>Discussion</h3>
+            <p>The findings reveal that user trust and interaction design significantly mediate digital purchasing behavior. For organizations, aligning data-driven marketing with HCI-focused design can enhance user satisfaction, purchase confidence, and inventory planning. This project bridges behavioral economics with user-centric design, highlighting that effective decision models must consider both psychological and interface factors.</p>
+        </div>
+
+    </section>
+    
+      <a class="scroll-link top-link" href="#top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
